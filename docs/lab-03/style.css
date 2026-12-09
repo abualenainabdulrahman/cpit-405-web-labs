@@ -1,0 +1,9 @@
+body{max-width:52rem;margin:2rem auto;padding:0 1rem;font:1rem/1.5 system-ui}
+.image-preview img{width:160px;max-width:70%;padding:5px;border:20px solid;border-color:skyblue lightpink lightgreen papayawhip}
+p > span{color:red}
+#header span{color:pink}
+span{color:green}
+#header *:last-child{color:orange}
+#header span:first-child:hover{color:blue}
+table{border-collapse:collapse}
+th,td{border:1px solid #999;padding:.5rem}

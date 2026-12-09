@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CPIT-405 lab 2</title><style>body{max-width:52rem;margin:2rem auto;padding:0 1rem;font:1rem/1.6 system-ui}table{border-collapse:collapse}td,th{padding:.4rem;border:1px solid #aaa}label{display:block;margin:.5rem 0}</style></head><body>
+<h1>Lab 2: HTML</h1>
+<a href="https://cpit405.gitlab.io">CPIT-405 course site</a>
+<p>HTML gives a web page structure.</p><hr><p>Links connect pages to related resources.</p>
+<a href="https://www.kau.edu.sa/"><img width="130" src="https://cpit405.gitlab.io/images/KAU_logo.png" alt="King Abdulaziz University"></a>
+<p><strong>Required:</strong> Bring your notebook.</p>
+<p>Review the notes <em>before</em> class.</p>
+<p>The formula is x<sup>2</sup>.</p>
+<p>Water is H<sub>2</sub>O.</p>
+<p>Room <span lang="ar">أ</span> opens at nine.</p>
+<h1>Heading elements</h1><h2>Summary</h2><p>Headings describe the structure of a page.</p>
+<h2>Examples</h2><h3>Example 1</h3><p>A chapter heading.</p><h3>Example 2</h3><p>A subsection heading.</p>
+<h2>See also</h2><p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML reference</a></p>
+<ol><li>Plan</li><li>Draft</li><li>Review</li></ol><ul><li>Pen</li><li>Paper</li><li>Notes</li></ul>
+<dl><dt>HTML</dt><dd>Web page markup</dd><dt>CSS</dt><dd>Web page styling</dd></dl>
+<table><thead><tr><th>Basics</th><th>Front-end Frameworks</th><th>Server-side frameworks</th></tr></thead><tbody>
+<tr><td>HTML</td><td>React</td><td>Spring</td></tr><tr><td>CSS</td><td>Angular</td><td>Django</td></tr><tr><td>JS</td><td>Vue</td><td>Laravel</td></tr></tbody></table>
+<h2>Login form</h2><form id="login"><label>Login <input name="login" autocomplete="username" required></label>
+<label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+<input type="submit" value="Log in"></form><p id="status" role="status"></p>
+<script>document.querySelector('#login').addEventListener('submit', event => {
+  event.preventDefault();
+  document.querySelector('#status').textContent = 'Form validated.';
+  event.currentTarget.reset();
+});</script>
+</body></html>
