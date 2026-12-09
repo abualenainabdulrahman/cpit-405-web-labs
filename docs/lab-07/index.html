@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lab 7 · Unsplash</title><style>body{margin:3rem auto;max-width:64rem;padding:0 1rem;font:1rem/1.6 system-ui}label{display:block;margin:.6rem 0}#photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}img{width:100%;aspect-ratio:4/3;object-fit:cover}</style></head><body>
+<h1>Unsplash Photo Search</h1>
+<form><label>Unsplash Access Key <input name="key" type="password" autocomplete="off" required></label>
+<label>Search terms <input name="query" required placeholder="Jeddah architecture"></label>
+<label>Request method <select name="method"><option value="xhr">XMLHttpRequest</option><option value="promise">Fetch with promises</option><option value="async">Fetch with async/await</option></select></label>
+<button>Search photos</button></form><p id="status" role="status"></p><div id="photos"></div>
+<script src="search.js" defer></script>
+</body></html>

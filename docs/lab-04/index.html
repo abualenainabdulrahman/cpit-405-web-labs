@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Great Auto Parts</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Great Auto Parts - Order Form</h1>
+<form id="order">
+<label>First Name<input required name="firstName" type="text" placeholder="Enter your first name" ></label>
+<label>Last Name<input required name="lastName" type="text" placeholder="Enter your last name" ></label>
+<label>Email<input required name="email" type="email" placeholder="Enter your email address" ></label>
+<label>Phone number<input required name="phone" type="tel" placeholder="Enter your phone number" ></label>
+<label>Make<input required name="make" type="text" placeholder="Make" ></label>
+<label>Model<input required name="model" type="text" placeholder="Model" ></label>
+<label>Year<input required name="year" type="number" placeholder="Year" min="1886" max="2100"></label>
+<label>Date<input required name="date" type="date" placeholder="" ></label>
+<label>Spare Part<input required name="part" type="text" placeholder="Enter the spare part you need" ></label>
+<label>Quantity<input required name="quantity" type="number" placeholder="Enter the quantity of the spare part you need" min="1"></label>
+<label>Comment<textarea name="comment" placeholder="Enter your comment" rows="8"></textarea></label>
+<button>Submit</button><output role="status"></output>
+</form>
+<script>document.querySelector('#order').addEventListener('submit', event => {
+  event.preventDefault();
+  document.querySelector('output').textContent = 'Order details validated.';
+});</script>
+</body></html>
